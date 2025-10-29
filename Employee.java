@@ -1,5 +1,3 @@
-package lab4.myWork;
-
 import java.util.Scanner;
 
 // Employee class
@@ -237,4 +235,5 @@ public class Q0 {
             }
         }
     }
+
 }
